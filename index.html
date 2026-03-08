@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Learner Gateway and Intranet Access Portal"
+    />
+    <title>Learner Gateway - Portal Access</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts - Lato -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Font Family */
+      * {
+        font-family: "Lato", sans-serif;
+      }
+
+      /* Ensure proper focus indicators for keyboard navigation (WCAG 2.4.7) */
+      *:focus-visible {
+        outline: 3px solid #242f60;
+        outline-offset: 2px;
+      }
+
+      body {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #212529;
+        background-color: #ffffff;
+        font-family: "Lato", sans-serif;
+      }
+
+      main {
+        min-height: 100vh;
+      }
+
+      /* Ensure table readability */
+      table {
+        font-size: 16px;
+      }
+
+      /* Button styling for accessibility */
+      .btn-primary {
+        background-color: #242f60;
+        border-color: #242f60;
+        color: #ffffff;
+      }
+
+      .btn-primary:hover {
+        background-color: #1a2242;
+        border-color: #151b32;
+      }
+
+      .btn-primary:focus {
+        outline: 3px solid #242f60;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 0.25rem rgba(36, 47, 96, 0.5);
+      }
+
+      /* Responsive padding */
+      .container-spacing {
+        padding: 2rem 1rem;
+      }
+
+      @media (max-width: 576px) {
+        .container-spacing {
+          padding: 1rem 0.75rem;
+        }
+      }
+
+      /* Header responsive spacing */
+      header .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+
+      @media (max-width: 576px) {
+        header .container {
+          padding-left: 0.75rem;
+          padding-right: 0.75rem;
+        }
+      }
+
+      /* Section margins */
+      section {
+        margin-bottom: 2rem;
+      }
+
+      @media (max-width: 576px) {
+        section {
+          margin-bottom: 1.5rem;
+        }
+      }
+
+      /* Responsive logo */
+      header picture img {
+        max-width: 100%;
+        height: auto;
+        width: clamp(120px, 25vw, 185px);
+      }
+
+      /* Image section margins */
+      .clickable-image {
+        margin-top: 1rem;
+        margin-bottom: 1.5rem;
+      }
+
+      @media (max-width: 576px) {
+        .clickable-image {
+          margin-top: 1rem;
+          margin-bottom: 1rem;
+        }
+      }
+
+      /* Clickable image styling */
+      .clickable-image {
+        cursor: pointer;
+        transition: opacity 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        border-radius: 4px;
+        display: block;
+      }
+
+      .clickable-image:hover {
+        opacity: 0.8;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Skip to Main Content Link (WCAG 2.4.1) -->
+    <a
+      href="#main-content"
+      class="btn btn-primary position-absolute top-0 start-0 m-2"
+      style="transform: translateY(-100%)"
+    >
+      Skip to main content
+    </a>
+
+    <!-- Navigation Header -->
+    <header class="py-4" style="background-color: #242f60">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between flex-wrap">
+          <picture>
+            <source
+              type="image/svg+xml"
+              srcset="https://ik.imagekit.io/s1sp3stox/_web/img/logo/stacked/logo-white-stacked-en.svg"
+            />
+            <img
+              src="https://ik.imagekit.io/s1sp3stox/_web/img/logo/stacked/logo-white-stacked-en.png"
+              srcset="https://ik.imagekit.io/s1sp3stox/_web/img/logo/stacked/logo-white-stacked-en.png, https://ik.imagekit.io/s1sp3stox/_web/img/logo/stacked/logo-white-stacked-en@2x.png 2x"
+              alt="Swansea University's Homepage"
+            />
+          </picture>
+          <h1 class="mb-0 text-white text-end" style="font-size: clamp(1.5rem, 5vw, 2.5rem)">Application Update</h1>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="container container-spacing">
+      <!-- Portal Comparison Table -->
+      <section class="mb-5">
+        <div class="table-responsive">
+          <h2>Move to Learner Gateway</h2>
+          <p class="lead">
+            This application is now available in Learner Gateway.
+            <strong>This may have a different name, so please check the reference table below </strong> to see where
+            your application has moved to. If you have any questions about where to find your application, please contact TBC.
+           
+          </p>
+          <!-- Call to Action Section -->
+          <section class="mb-5">
+            <div class="d-grid gap-3 d-sm-flex gap-sm-2">
+              <a
+                href="https://learner-gateway.example.com"
+                class="btn btn-primary btn-lg"
+                role="button"
+              >
+                Go to Learner Gateway
+              </a>
+              <a
+                href="https://intranet.example.com"
+                class="btn btn-outline-primary btn-lg"
+                role="button"
+              >
+                Go to Intranet Homepage
+              </a>
+            </div>
+          </section>
+
+          <table class="table table-striped table-hover border">
+            <caption class="caption-top">
+              Applications and features comparison between Intranet and Learner Gateway
+            </caption>
+            <thead class="table-dark" style="background-color: #242f60">
+              <tr>
+                <th scope="col">Intranet</th>
+                <th scope="col">Learner Gateway</th>
+                <th scope="col">Features</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Student Enquiry and Student Enquiry Beta</td>
+                <td>Student Advanced Search</td>
+                <td>Lookup students, generate cohort reports and export information</td>
+              </tr>
+              <tr>
+                <td>Enrolment Rules</td>
+                <td>Enrolment Dashboard</td>
+                <td>Review outstanding enrolments, manage enrolment requests</td>
+              </tr>
+              <tr>
+                <td>Module Maintenance</td>
+                <td>(APA) Academic Progression Awards</td>
+                <td>Features</td>
+              </tr>
+              <tr>
+                <td>PAM</td>
+                <td>CPA Curriculum Prgramme Management</td>
+                <td>Features</td>
+              </tr>
+              <tr>
+                <td>Admissions</td>
+                <td>Apply Dashboard</td>
+                <td>Features</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section>
+        <h3>Finding Applications Resources</h3>
+        <p>Learner Gateway applications are located in the sidebar are assigned by staff role, if you do not have correct access please log a ticket in Service Portal.</a></p>
+        
+        <img src="/img/screen-shot-menu.png" width="300" alt="Learner Gateway sidebar showing applications section" class="img-fluid mb-3 clickable-image" data-bs-toggle="modal" data-bs-target="#imageModal" role="button" />
+        <p class="text-muted">Unfortunately, we cannot link directly to the applications in Learner Gateway</p>
+      </section>
+
+      <!-- Image Modal -->
+      <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="imageModalLabel">Learner Gateway Applications</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="/img/screen-shot-menu.png" alt="Learner Gateway sidebar showing applications section" class="img-fluid" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light text-dark py-4 mt-5 border-top">
+      <div class="container text-center">
+        <p class="mb-0">
+          &copy; 2026 Learning Portal. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
